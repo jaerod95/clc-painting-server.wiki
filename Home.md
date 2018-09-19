@@ -47,28 +47,28 @@ Contact me with any questions you may have.
     <th>email</th>
   </tr>
   <tr>
-    <th>Jason Rodriguez</th>
-    <th>jaerod95</th> 
-    <th>jason@frenteventures.com</th>
+    <td>Jason Rodriguez</td>
+    <td>jaerod95</td> 
+    <td>jason@frenteventures.com</td>
   </tr>
   <tr>
-    <th>Stephanie Brown</th>
-    <th>Github Username</th> 
-    <th>email</th>
+    <td>Stephanie Brown</td>
+    <td>Github Username</td> 
+    <td>email</td>
   </tr>
   <tr>
-    <th>Britton Bunn</th>
-    <th>Github Username</th> 
-    <th>email</th>
+    <td>Britton Bunn</td>
+    <td>Github Username</td> 
+    <td>email</td>
   </tr>
   <tr>
-    <th>Pauline Caussé</th>
-    <th>Github Username</th> 
-    <th>email</th>
+    <td>Pauline Caussé</td>
+    <td>Github Username</td> 
+    <td>email</td>
   </tr>
   <tr>
-    <th>Seth Johnson</th>
-    <th>Github Username</th> 
-    <th>email</th>
+    <td>Seth Johnson</td>
+    <td>Github Username</td> 
+    <td>email</td>
   </tr>
 </table>`
