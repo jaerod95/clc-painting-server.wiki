@@ -60,8 +60,8 @@ Contact me with any questions you may have.
   </tr>
   <tr>
     <td>Britton Bunn</td>
-    <td>Github Username</td> 
-    <td>email</td>
+    <td>BrittonBunn</td> 
+    <td>britton.bunn@gmail.com</td>
   </tr>
   <tr>
     <td>Pauline Caussé</td>
