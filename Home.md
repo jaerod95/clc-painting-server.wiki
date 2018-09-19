@@ -55,8 +55,8 @@ Contact me with any questions you may have.
   </tr>
   <tr>
     <td>Stephanie Brown</td>
-    <td>Github Username</td> 
-    <td>email</td>
+    <td>StephBrown923</td> 
+    <td>stephy.mlbrown@gmail.com</td>
   </tr>
   <tr>
     <td>Britton Bunn</td>
