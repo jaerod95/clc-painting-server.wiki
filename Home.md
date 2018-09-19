@@ -35,51 +35,40 @@ We will be focusing on building an android mobile application along with a node 
 - graphql
 - AWS services
 
-#### 10-15 Students:
-
-We will include the construction of a web application along with the android app and node server.
-
-##### Technologies for the Web App:
-
-- Vue.js (or react/angular and their equivalents for the following. I just prefer Vue)
-- Vuex
-- Vuetify
-- axios
-
-#### 15-20 Students:
-
-We will include an iOS application as well as the web app, android app, and node server.
-
-##### Technologies for the iOS App:
-
-Cocoa pods:
-- alamofire
-- Layout
-- MaterialComponents
-
-#### 20+ Students:
-
-We can also dabble with building an electron application mimicking our web application and everything else stated above.
-
-##### Technologies for the Electron App:
-
-- Quasar Framework (cross-platform, super cool, based on vue)
-- etc
-
 All of these also include building a solid dev environment and CI/CD system.
-
-
-I have 1-3 years of experience working with each of these technologies and am open to those who would be interested in trying something new! I hope this project will be a cool opportunity for everyone to learn from each other, and work together to build something that solves a real-world problem!
 
 Contact me with any questions you may have.
 
-# Member Sign Up:
-1. Jason Rodriguez
-2. Andrew Gill
-3. Charles Tolley
-4. Pauline Caussé
-5. Tanner Cranor (web-app!)
-6. Jacob Huffaker
-7. Seth Johnson
-8. Jeremy Keith
-9. Sam Beckett
+## Members:
+`<table>
+  <tr>
+    <th>Name</th>
+    <th>Github Username</th> 
+    <th>email</th>
+  </tr>
+  <tr>
+    <th>Jason Rodriguez</th>
+    <th>jaerod95</th> 
+    <th>jason@frenteventures.com</th>
+  </tr>
+  <tr>
+    <th>Stephanie Brown</th>
+    <th>Github Username</th> 
+    <th>email</th>
+  </tr>
+  <tr>
+    <th>Britton Bunn</th>
+    <th>Github Username</th> 
+    <th>email</th>
+  </tr>
+  <tr>
+    <th>Pauline Caussé</th>
+    <th>Github Username</th> 
+    <th>email</th>
+  </tr>
+  <tr>
+    <th>Seth Johnson</th>
+    <th>Github Username</th> 
+    <th>email</th>
+  </tr>
+</table>`
