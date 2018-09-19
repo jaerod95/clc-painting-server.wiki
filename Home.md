@@ -40,7 +40,7 @@ All of these also include building a solid dev environment and CI/CD system.
 Contact me with any questions you may have.
 
 ## Members:
-`<table>
+<table>
   <tr>
     <th>Name</th>
     <th>Github Username</th> 
@@ -71,4 +71,4 @@ Contact me with any questions you may have.
     <td>Github Username</td> 
     <td>email</td>
   </tr>
-</table>`
+</table>
