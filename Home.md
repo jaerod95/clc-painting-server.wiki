@@ -1,4 +1,5 @@
 [Link to android repo](https://github.com/jaerod95/clc-painting-android/wiki)
+
 I’ve been in contact with CLC Painting down in Arizona, and they have agreed to let a team of students develop a project they’ve had on the back burners for a while now.
 
 ### The Project:
