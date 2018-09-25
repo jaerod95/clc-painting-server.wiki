@@ -3,10 +3,10 @@
 Project Summary:
 
 
-Project Manager/QA: Jason
+Project Manager/QA: Jason Rodriguez
 
 
-Chief Architect/Server Integrations: Stephanie
+Chief Architect/Server Integrations: Stephanie Brown
 
 
 Web-side Lead: Pauline Causse
