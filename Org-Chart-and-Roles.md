@@ -7,7 +7,9 @@ Project Manager/QA: Jason Rodriguez
 
 
 Chief Architect/Server Integrations: Stephanie Brown
-
+- Ensure coherency of design across all features of system
+- Coordinate between teams and PM about design changes
+- Work with SSL to properly manipulate, store, package, and send data
 
 Web-side Lead: Pauline Causse
 
