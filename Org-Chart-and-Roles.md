@@ -1,4 +1,4 @@
-![orgChart](https://www.lucidchart.com/documents/view/42bfd471-b699-4e0a-93d8-e62eb0510999/0)
+
 
 Project Summary:
 
