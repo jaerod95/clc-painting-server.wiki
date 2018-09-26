@@ -17,4 +17,6 @@ Web-side Lead: Pauline Causse
 Web Integrations: Seth Johnson
 
 
-Server-side Lead: Briton Bunn
+Server-side Lead: Britton Bunn
+ - Lead the design of the server-side system, including algorithms and database operations  
+ - Coordinate assignments and manage progress of server-side tasks
