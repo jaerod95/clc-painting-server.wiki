@@ -64,11 +64,11 @@ Contact me with any questions you may have.
   <tr>
     <td>Pauline Caussé</td>
     <td>Github Username</td> 
-    <td>email</td>
+    <td>caussepa@gmail.com</td>
   </tr>
   <tr>
     <td>Seth Johnson</td>
     <td>Github Username</td> 
-    <td>caussepa@gmail.com</td>
+    <td>email</td>
   </tr>
 </table>
