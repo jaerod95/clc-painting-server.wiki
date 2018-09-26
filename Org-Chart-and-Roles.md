@@ -12,7 +12,8 @@ Chief Architect/Server Integrations: Stephanie Brown
 - Work with SSL to properly manipulate, store, package, and send data
 
 Web-side Lead: Pauline Causse
-
+- Lead the design of the client-side system, including the user experience and layout of the website
+- Coordinate assignments and manage progress of client-side tasks
 
 Web Integrations: Seth Johnson
 
