@@ -68,7 +68,7 @@ Contact me with any questions you may have.
   </tr>
   <tr>
     <td>Seth Johnson</td>
-    <td>Github Username</td> 
-    <td>email</td>
+    <td>spj456</td> 
+    <td>spj432@gmail.com</td>
   </tr>
 </table>
