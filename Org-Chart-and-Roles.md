@@ -1,7 +1,7 @@
 ![OrgChart](https://www.lucidchart.com/publicSegments/view/0e0b4244-f5ee-427e-9d78-1d4612f02c4e/image.png)
 
 Project Summary:
-
+Our project consists of 5 team members filling the roles of Cheif Architect, Project Manager, Server-side Lead, Server-side Integration, Web-side Lead, Web-side Integration, and Quality Assurance.
 
 Project Manager/QA: Jason Rodriguez
 - Oversee project plan development and ensure the following of it throughout the project
