@@ -1,7 +1,8 @@
 ![OrgChart](https://www.lucidchart.com/publicSegments/view/0e0b4244-f5ee-427e-9d78-1d4612f02c4e/image.png)
 
 Project Summary:
-Our project consists of 5 team members filling the roles of Chief Architect, Project Manager, Server-side Lead, Server-side Integration, Web-side Lead, Web-side Integration, and Quality Assurance. The front-end team, which consists of web-side lead and integration will be responsible for all things user-facing. The back-end team will be responsible for implementing a server with APIs accessible to the front-end as well as databases for all object data. The QA will be responsible for assuring quality and correctness of product functionality.
+Employee Sorter is a tool to maximize efficiency and profitability for CLC Painting by matching employee skill-levels with specific projects. The software aims to optimize the amount of work and projects completed each day.
+
 
 Project Manager/QA: Jason Rodriguez
 - Oversee project plan development and ensure the following of it throughout the project
