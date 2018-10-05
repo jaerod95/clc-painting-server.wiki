@@ -20,13 +20,13 @@
 - Manager can sort employees with button that executes sorting algorithm and displays results
 
 ### Algorithm for sorting employees:
-	- Projects
-		Start date/ end date
+- Projects
+Start date/ end date
 		Min employees
 		Max employees
 		One lead employee per project
 Total hours
-		Priority
+Priority
 	- Employees
 		Is experienced 
 		Available hours
