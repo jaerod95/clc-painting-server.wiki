@@ -1,3 +1,27 @@
+# Deliverables:
+## 11/12:
+###	Views:
+		- Mock up all the front end Views (except gantt chart view)
+###	Features:
+		- GUI works with dummy data to show flow
+		- Mocked endpoints (fake data)
+###	Algorithm Progress:
+		- Define model
+		- Setup DB with all CRUD operations
+		- Set up functioning endpoints with fake data in proper format
+	
+## 12/10:
+### 	 Views:
+		- Views are all connected to the backend
+###	 Features:
+		- Real data storage and CRUD operations
+		- Gantt chart hour by hour view
+		-Polished UI views (after user feedback)
+###	 Algorithm Progress:
+		- Implement algorithm to sort by employee characteristics and project’s specs
+		- Connect real results to endpoints (instead of the fake data)
+		- Make algorithm more complex (until deadline)
+
 # Core User Requirements:
 ## Project View
 	- Project description
@@ -15,7 +39,7 @@
 	- Manager can edit and delete employees
 ## Hour by Hour view 
 	- Who is where at every hour of the day (GANTT chart)
-	- Hover over pulls up gantt of employees/time
+	- Hover over pulls up GANTT of employees/time
 ## Main Page View
 	- Manager can sort employees with button that executes sorting algorithm and displays results
 
@@ -24,7 +48,6 @@
 		Start date/ end date
 		Min employees
 		Max employees
-		One lead employee per project
 		Total hours
 		Priority
 	- Employees
@@ -34,6 +57,7 @@
 # Optional Features:
 	- Authentication
 	- 40 Hour time tracking limit (based on past employment)
+	- One lead employee per project for algorithm inclusion
 
 # NOT Building: 
 	- Hours tracker
