@@ -1,26 +1,26 @@
 # Deliverables:
 ## 11/12:
 ###	Views:
-		- Mock up all the front end Views (except gantt chart view)
+	- Mock up all the front end Views (except gantt chart view)
 ###	Features:
-		- GUI works with dummy data to show flow
-		- Mocked endpoints (fake data)
+	- GUI works with dummy data to show flow
+	- Mocked endpoints (fake data)
 ###	Algorithm Progress:
-		- Define model
-		- Setup DB with all CRUD operations
-		- Set up functioning endpoints with fake data in proper format
+	- Define model
+	- Setup DB with all CRUD operations
+	- Set up functioning endpoints with fake data in proper format
 	
 ## 12/10:
-### 	 Views:
-		- Views are all connected to the backend
-###	 Features:
-		- Real data storage and CRUD operations
-		- Gantt chart hour by hour view
-		-Polished UI views (after user feedback)
-###	 Algorithm Progress:
-		- Implement algorithm to sort by employee characteristics and project’s specs
-		- Connect real results to endpoints (instead of the fake data)
-		- Make algorithm more complex (until deadline)
+### 	Views:
+	- Views are all connected to the backend
+###	Features:
+	- Real data storage and CRUD operations
+	- Gantt chart hour by hour view
+	- Polished UI views (after user feedback)
+###	Algorithm Progress:
+	- Implement algorithm to sort by employee characteristics and project’s specs
+	- Connect real results to endpoints (instead of the fake data)
+	- Make algorithm more complex (until deadline)
 
 # Core User Requirements:
 ## Project View
