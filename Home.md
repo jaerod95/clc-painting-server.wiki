@@ -63,7 +63,7 @@ Contact me with any questions you may have.
   </tr>
   <tr>
     <td>Pauline Caussé</td>
-    <td>Github Username</td> 
+    <td>caussepa</td> 
     <td>caussepa@gmail.com</td>
   </tr>
   <tr>
