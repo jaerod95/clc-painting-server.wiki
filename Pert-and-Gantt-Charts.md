@@ -1,1 +1,1 @@
-''![Pert Chart](https://www.lucidchart.com/publicSegments/view/0e0b4244-f5ee-427e-9d78-1d4612f02c4e/pert.png
+[Gantt Chart](https://docs.google.com/spreadsheets/d/1PmpZU18ni0AJ1oAQLibtz0n160LY1di9MqPB1HweElE/edit?usp=sharing)
