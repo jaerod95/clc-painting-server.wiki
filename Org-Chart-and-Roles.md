@@ -1,4 +1,4 @@
-![OrgChart](https://www.lucidchart.com/publicSegments/view/0e0b4244-f5ee-427e-9d78-1d4612f02c4e/image.png)
+``![OrgChart](https://www.lucidchart.com/publicSegments/view/0e0b4244-f5ee-427e-9d78-1d4612f02c4e/image.png)
 
 Project Summary:
 Employee Sorter is a tool to maximize efficiency and profitability for CLC Painting by matching employee skill-levels with specific projects. The software aims to optimize the amount of work and projects completed each day.
