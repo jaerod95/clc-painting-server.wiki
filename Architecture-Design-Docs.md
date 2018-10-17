@@ -1,1 +1,1 @@
-..
+[Architecture/DesignDocs](https://docs.google.com/document/d/1DbNqJcIHC9uMzLFXjbx8wH7ZnEoVTvTGOP5qdt96JgU/edit?usp=sharing)
