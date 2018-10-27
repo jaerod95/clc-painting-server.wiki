@@ -5,3 +5,5 @@
 10/13: [Week 3](https://docs.google.com/spreadsheets/d/13jhNZp-pipKE4SSVf-gl80CPOumNVeDFUzRyPgrd0PE/edit?usp=sharing)
 
 10/20: [Week 4](https://docs.google.com/spreadsheets/d/1IxoorR9IlklAtvgjqiBXsB2dBkuR5iI2b88YNbv4dSY/edit?usp=sharing)
+
+10/27: [Week 5](https://docs.google.com/spreadsheets/d/1NxMrpF6z6RkBo46gvcWuuc-SR2dNudr6DCepOL52JIA/edit?usp=sharing)
