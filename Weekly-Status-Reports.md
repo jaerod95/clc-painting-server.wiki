@@ -11,3 +11,5 @@
 11/03: [Week 6](https://docs.google.com/spreadsheets/d/1XgyKeoWLUxZrEHgyo0WMD1NW2EX6jYWzSPV4H8UdOU4/edit?usp=sharing)
 
 11/10: [Week 7](https://docs.google.com/spreadsheets/d/1HRD7kpuGjoYllkqscDv12t17MW0LAeuyHPY5lJfZorY/edit?usp=sharing)
+
+11/17: [Week 8](https://docs.google.com/spreadsheets/d/1QSjKEZDM3shm-P1skuzC1lDe8OoOQrmIs3HNLzpkNEk/edit?usp=sharing)
