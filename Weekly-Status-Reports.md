@@ -16,4 +16,4 @@
 
 12/1: [Week 9](https://docs.google.com/spreadsheets/d/1rs8Hv_-qFg7iuutno3L0c8UB8_Yr3IDYNrCPVELjUfY/edit?usp=sharing)
 
-12/8: [Week 10](https://docs.google.com/spreadsheets/d/1rs8Hv_-qFg7iuutno3L0c8UB8_Yr3IDYNrCPVELjUfY/edit?usp=sharing)
+12/8: [Week 10](https://docs.google.com/spreadsheets/d/1-dc5CuPsuQ_jxteVQi35EIfNyrTWPwl9OYUnDHbB7fw/edit?usp=sharing)
